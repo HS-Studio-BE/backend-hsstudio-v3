@@ -1,0 +1,15 @@
+/dist
+/node_modules
+*.tsbuildinfo
+*.log
+
+# dotenv environment variable files
+.env
+.env.dev
+.env.local
+
+# Uploaded photos (disk storage, local)
+/uploads
+
+# Upload package for the hosting (pnpm package:hosting)
+/release

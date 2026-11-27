@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1795636295648,
+      "tag": "0000_silly_mad_thinker",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1795636474135,
+      "tag": "0001_sturdy_paper_doll",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1795640810357,
+      "tag": "0002_whole_starjammers",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1795703626395,
+      "tag": "0003_amazing_the_anarchist",
+      "breakpoints": true
+    }
+  ]
+}

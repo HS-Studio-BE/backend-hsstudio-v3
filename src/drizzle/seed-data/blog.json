@@ -1,0 +1,1112 @@
+{
+  "venues": [
+    {
+      "slug": "ambiorix",
+      "name": "Ambiorix",
+      "city": "Brugge",
+      "type": {
+        "nl": "Danscafé",
+        "en": "Dance bar"
+      },
+      "url": "https://www.facebook.com/profile.php?id=61576314457965",
+      "about": {
+        "nl": "Ambiorix ademt karakter en intimiteit, met een ruimte die uitnodigt tot focus en beleving. De setting voelt rauw maar warm aan, waardoor muziek hier direct binnenkomt en blijft hangen.",
+        "en": "Ambiorix breathes character and intimacy, a room that invites focus and feeling. The setting is raw but warm, so the music lands straight away and stays."
+      }
+    },
+    {
+      "slug": "place2party",
+      "name": "Place2Party",
+      "city": "Torhout",
+      "type": {
+        "nl": "Club",
+        "en": "Club"
+      },
+      "url": "https://place2party.be",
+      "about": {
+        "nl": "Place2Party straalt energie en toegankelijkheid uit, met een open en dynamische zaal die de muziek meteen laat doorwerken op het publiek. Krachtig geluid en ondersteunend licht bouwen de sfeer snel op.",
+        "en": "Place2Party is all energy and ease, an open, lively room where the music reaches the crowd at once. Strong sound and supporting light build the mood fast."
+      }
+    },
+    {
+      "slug": "ntgent",
+      "name": "NT Gent",
+      "city": "Gent",
+      "type": {
+        "nl": "Theaterzaal",
+        "en": "Theatre"
+      },
+      "url": "https://www.ntgent.be/nl",
+      "about": {
+        "nl": "Een toonaangevend theaterhuis dat verbeelding en maatschappelijk engagement samenbrengt. De zaal en foyer vormen een plek waar verhalen tot leven komen.",
+        "en": "A leading theatre house that brings imagination and social engagement together. Its hall and foyer are a place where stories come alive."
+      }
+    },
+    {
+      "slug": "voorhavenpark",
+      "name": "Voorhavenpark",
+      "city": "Gent",
+      "type": {
+        "nl": "Publiek park",
+        "en": "Public park"
+      },
+      "url": "https://jazzintpark.be/",
+      "about": {
+        "nl": "Een groen park in Muide-Meulestede dat het industriële verleden van de Gentse haven combineert met ontspanning: oude treinsporen, kasseien en restanten van de historische Voorhaven.",
+        "en": "A green park in Muide-Meulestede that mixes the industrial past of Ghent's docks with leisure: old railway tracks, cobbles and what's left of the historic Voorhaven."
+      }
+    },
+    {
+      "slug": "patersdreef",
+      "name": "Patersdreef",
+      "city": "Tielt"
+    },
+    {
+      "slug": "flexpo",
+      "name": "Flexpo",
+      "city": "Gent"
+    },
+    {
+      "slug": "nelson-mandelaplein",
+      "name": "Nelson Mandelaplein",
+      "city": "Kortrijk"
+    }
+  ],
+  "artists": [
+    {
+      "slug": "pat-b",
+      "name": "Pat B",
+      "role": "DJ",
+      "genres": [
+        "hardstyle",
+        "jumpstyle"
+      ],
+      "about": {
+        "nl": "Pat B brengt altijd een intense en meeslepende performance, met een geluid dat zowel strak als gelaagd aanvoelt: spanningsopbouw door subtiele veranderingen, en krachtige ontladingen die de aandacht vasthouden.",
+        "en": "Pat B always brings an intense, gripping performance, with a sound both tight and layered: tension built through small changes, and big releases that hold the room."
+      }
+    }
+  ],
+  "posts": [
+    {
+      "slug": "pat-b-at-ambiorix-brugge",
+      "type": "story",
+      "date": "2025-09-12",
+      "readMin": 3,
+      "venue": "ambiorix",
+      "artist": "pat-b",
+      "tags": [
+        "nightlife",
+        "dj"
+      ],
+      "title": {
+        "nl": "Pat B in Ambiorix",
+        "en": "Pat B at Ambiorix"
+      },
+      "excerpt": {
+        "nl": "De clash tussen Pat B en Miss Puss maakte van Ambiorix een snelkookpan van geluid en energie. Scherpe overgangen, meedogenloze beats en een zaal die geen moment stilstond.",
+        "en": "The clash between Pat B and Miss Puss turned Ambiorix into a pressure cooker of sound and energy. Sharp transitions, relentless beats and a crowd that never stopped moving."
+      },
+      "photos": [
+        {
+          "src": "asset:prtf-night/sized/prtf-night-3.jpg",
+          "large": "asset:prtf-night/prtf-night-3.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-7.jpg",
+          "large": "asset:prtf-night/prtf-night-7.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-12.jpg",
+          "large": "asset:prtf-night/prtf-night-12.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-18.jpg",
+          "large": "asset:prtf-night/prtf-night-18.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-21.jpg",
+          "large": "asset:prtf-night/prtf-night-21.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-26.jpg",
+          "large": "asset:prtf-night/prtf-night-26.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-6.jpg",
+          "large": "asset:prtf-night/prtf-night-6.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-13.jpg",
+          "large": "asset:prtf-night/prtf-night-13.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-15.jpg",
+          "large": "asset:prtf-night/prtf-night-15.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-17.jpg",
+          "large": "asset:prtf-night/prtf-night-17.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-19.jpg",
+          "large": "asset:prtf-night/prtf-night-19.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-23.jpg",
+          "large": "asset:prtf-night/prtf-night-23.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-35.jpg",
+          "large": "asset:prtf-night/prtf-night-35.jpg"
+        }
+      ],
+      "body": [
+        {
+          "kind": "row",
+          "items": [
+            {
+              "kind": "photo",
+              "i": 1,
+              "shape": "wide"
+            },
+            {
+              "kind": "artist"
+            },
+            {
+              "kind": "photo",
+              "i": 2,
+              "shape": "wide"
+            }
+          ]
+        },
+        {
+          "kind": "row",
+          "items": [
+            {
+              "kind": "photo",
+              "i": 3,
+              "shape": "tall"
+            },
+            {
+              "kind": "photo",
+              "i": 12,
+              "shape": "wide"
+            }
+          ]
+        },
+        {
+          "kind": "quote",
+          "text": {
+            "nl": "Op zo’n moment hoef je niets te regisseren. Je moet alleen op tijd klaarstaan.",
+            "en": "At a moment like that you don't have to direct anything. You just have to be ready in time."
+          }
+        },
+        {
+          "kind": "row",
+          "items": [
+            {
+              "kind": "photo",
+              "i": 6,
+              "shape": "wide"
+            },
+            {
+              "kind": "photo",
+              "i": 7,
+              "shape": "tall"
+            }
+          ]
+        },
+        {
+          "kind": "row",
+          "items": [
+            {
+              "kind": "text",
+              "text": {
+                "nl": "De eerste uren bouwden langzaam op. Ik fotografeerde vooral van achteraan: de lichtbundels door de rook, de silhouetten die nog twijfelden. Rond middernacht kantelde het. De overgangen werden scherper, de breaks korter, en de dansvloer gaf zich gewonnen.",
+                "en": "The first hours built slowly. I mostly shot from the back: the beams through the haze, the silhouettes still making up their minds. Around midnight it tipped. Transitions got sharper, breaks shorter, and the dance floor gave in."
+              }
+            },
+            {
+              "kind": "photo",
+              "i": 4,
+              "shape": "tall"
+            },
+            {
+              "kind": "photo",
+              "i": 5,
+              "shape": "wide"
+            }
+          ]
+        },
+        {
+          "kind": "venue"
+        },
+        {
+          "kind": "row",
+          "items": [
+            {
+              "kind": "photo",
+              "i": 8,
+              "shape": "tall"
+            },
+            {
+              "kind": "photo",
+              "i": 9,
+              "shape": "wide"
+            },
+            {
+              "kind": "text",
+              "heading": {
+                "nl": "De clash",
+                "en": "The clash"
+              },
+              "text": {
+                "nl": "Het laatste uur speelden ze back-to-back. Elke track was een antwoord op de vorige, en het publiek koos telkens kant. Voor mij betekende dat: dicht bij de booth blijven, kort op de hoek van de tafel, en de handen in de lucht meenemen in het beeld. Wat overblijft na zo’n avond is niet de setlist, maar de energie in de foto’s. Daar doe ik het voor.",
+                "en": "The last hour they went back-to-back. Every track answered the one before, and the crowd picked a side each time. For me that meant staying close to the booth, tight on the corner of the table, and bringing the hands in the air into the frame. What stays after a night like this isn't the setlist but the energy in the photos. That's what I do it for."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "row",
+          "items": [
+            {
+              "kind": "photo",
+              "i": 11,
+              "shape": "tall"
+            },
+            {
+              "kind": "photo",
+              "i": 10,
+              "shape": "wide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "waarom-ik-zonder-flits-begin",
+      "type": "journal",
+      "date": "2025-09-02",
+      "readMin": 5,
+      "venue": null,
+      "artist": null,
+      "tags": [
+        "werkwijze"
+      ],
+      "title": {
+        "nl": "Waarom ik zonder flits begin",
+        "en": "Why I start without a flash"
+      },
+      "excerpt": {
+        "nl": "Het eerste uur van een avond fotografeer ik bijna altijd met het licht dat er al is. Niet omdat flits slecht is, maar omdat je pas weet wat een zaal nodig heeft als je ze eerst hebt gezien zoals de mensen er zelf in staan. Over kijken voor je schiet, en waarom de beste foto van de avond zelden de eerste is.",
+        "en": "The first hour of a night I nearly always shoot with the light that's already there. Not because flash is bad, but because you only know what a room needs once you've seen it the way the people in it do. On looking before shooting, and why the best photo of the night is rarely the first."
+      },
+      "photos": [],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Het eerste uur van een avond fotografeer ik bijna altijd met het licht dat er al is. Niet omdat flits slecht is: zonder flits zou de helft van mijn beste foto’s niet bestaan. Maar omdat je pas weet wat een zaal nodig heeft als je ze eerst hebt gezien zoals de mensen er zelf in staan.",
+            "en": "The first hour of a night I nearly always shoot with the light that's already there. Not because flash is bad: without it half my best photos wouldn't exist. But because you only know what a room needs once you've seen it the way the people in it do."
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Elke zaal heeft zijn eigen licht. Een club met lasers en rook vraagt iets anders dan een danscafé met een paar warme spots boven de bar. Als ik meteen flits, fotografeer ik mijn eigen licht in plaats van het hunne. Dan lijkt elke avond op elkaar.",
+            "en": "Every room has its own light. A club with lasers and haze asks for something different than a bar with a few warm spots over the counter. If I flash straight away, I'm photographing my light instead of theirs. Then every night looks the same."
+          }
+        },
+        {
+          "kind": "quote",
+          "text": {
+            "nl": "Kijken is het halve werk. Pas daarna weet je waar je camera moet staan.",
+            "en": "Looking is half the work. Only then do you know where your camera should be."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "nl": "Kijken voor je schiet",
+            "en": "Looking before shooting"
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Dus loop ik eerst rond. Waar valt het licht? Waar staan de mensen die de avond gaan dragen? Waar komt de rook samen? Pas als ik dat weet, beslis ik of en hoe ik flits, en vanuit welke hoek. Vaak is het antwoord: een klein beetje, van opzij, net genoeg om een gezicht uit het donker te halen.",
+            "en": "So I walk around first. Where does the light fall? Where are the people who will carry the night? Where does the haze gather? Only once I know that do I decide whether and how to flash, and from which side. Often the answer is: a little, from the side, just enough to lift a face out of the dark."
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "En dat is ook waarom de beste foto van de avond zelden de eerste is. De eerste foto’s zijn om te leren. De beste komen als je de zaal kent.",
+            "en": "And that's why the best photo of the night is rarely the first. The first photos are for learning. The best come once you know the room."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "dreef-festival-2025",
+      "type": "photo",
+      "date": "2025-08-01",
+      "readMin": null,
+      "venue": "patersdreef",
+      "artist": null,
+      "tags": [
+        "festival"
+      ],
+      "title": {
+        "nl": "Dreef Festival 2025",
+        "en": "Dreef Festival 2025"
+      },
+      "excerpt": {
+        "nl": "Zon, muziek en een volle dreef.",
+        "en": "Sun, music and a packed lane."
+      },
+      "photos": [
+        {
+          "src": "asset:prtf-event/sized/prtf-event-4.jpg",
+          "large": "asset:prtf-event/prtf-event-4.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-9.jpg",
+          "large": "asset:prtf-event/prtf-event-9.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-15.jpg",
+          "large": "asset:prtf-event/prtf-event-15.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-21.jpg",
+          "large": "asset:prtf-event/prtf-event-21.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-27.jpg",
+          "large": "asset:prtf-event/prtf-event-27.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-33.jpg",
+          "large": "asset:prtf-event/prtf-event-33.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-37.jpg",
+          "large": "asset:prtf-event/prtf-event-37.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-12.jpg",
+          "large": "asset:prtf-event/prtf-event-12.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-40.jpg",
+          "large": "asset:prtf-event/prtf-event-40.jpg"
+        }
+      ],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Een zomerdag onder de lindebomen van de Patersdreef in Tielt: van de eerste act in de namiddag tot de laatste set na zonsondergang.",
+            "en": "A summer day under the lime trees of the Patersdreef in Tielt: from the first act in the afternoon to the last set after sunset."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "dsa-gala-avond-2025",
+      "type": "story",
+      "date": "2025-08-18",
+      "readMin": 3,
+      "venue": "ntgent",
+      "artist": null,
+      "tags": [
+        "gala",
+        "corporate"
+      ],
+      "title": {
+        "nl": "DSA Gala Avond 2025",
+        "en": "DSA Gala Night 2025"
+      },
+      "excerpt": {
+        "nl": "Een avond in gala in de theaterzaal van NT Gent: elegant, formeel, en toch een dansvloer die tegen middernacht volledig losging.",
+        "en": "A night in black tie in the NT Gent theatre: elegant and formal, and still a dance floor that let go completely around midnight."
+      },
+      "photos": [
+        {
+          "src": "asset:prtf-event/sized/prtf-event-2.jpg",
+          "large": "asset:prtf-event/prtf-event-2.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-11.jpg",
+          "large": "asset:prtf-event/prtf-event-11.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-19.jpg",
+          "large": "asset:prtf-event/prtf-event-19.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-25.jpg",
+          "large": "asset:prtf-event/prtf-event-25.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-31.jpg",
+          "large": "asset:prtf-event/prtf-event-31.jpg"
+        }
+      ],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Een gala vraagt een andere manier van werken dan een club. De eerste helft van de avond is formeel: aankomst, toespraken, diner. Dan wil je onzichtbaar zijn, en toch elk moment vangen dat later in een jaarverslag of op een scherm terechtkomt.",
+            "en": "A gala asks for a different way of working than a club. The first half of the night is formal: arrivals, speeches, dinner. You want to be invisible then, and still catch every moment that will end up in a report or on a screen later."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            0,
+            1
+          ]
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "NT Gent helpt daarbij. De theaterzaal heeft licht dat al mooi is voor je begint, en de foyer is gemaakt om in rond te lopen. Ik werkte er bijna de hele avond zonder flits.",
+            "en": "NT Gent helps. The theatre has light that looks good before you even start, and the foyer is made for walking around in. I worked almost the whole night without a flash."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            2
+          ]
+        },
+        {
+          "kind": "quote",
+          "text": {
+            "nl": "Tegen middernacht waren de strikjes los en de schoenen uit.",
+            "en": "By midnight the bow ties were loose and the shoes were off."
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "En dan, na het dessert, gaat de muziek harder en wordt het een feest. Dat contrast, van formeel naar volledig los, is wat een gala zo fijn maakt om te fotograferen.",
+            "en": "And then, after dessert, the music goes up and it turns into a party. That contrast, from formal to completely loose, is what makes a gala such a joy to shoot."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "massacantus-2025",
+      "type": "photo",
+      "date": "2025-07-01",
+      "readMin": null,
+      "venue": "flexpo",
+      "artist": null,
+      "tags": [
+        "student"
+      ],
+      "title": {
+        "nl": "Massacantus 2025",
+        "en": "Massacantus 2025"
+      },
+      "excerpt": {
+        "nl": "Duizenden stemmen, één lied.",
+        "en": "Thousands of voices, one song."
+      },
+      "photos": [
+        {
+          "src": "asset:prtf-night/sized/prtf-night-22.jpg",
+          "large": "asset:prtf-night/prtf-night-22.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-25.jpg",
+          "large": "asset:prtf-night/prtf-night-25.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-29.jpg",
+          "large": "asset:prtf-night/prtf-night-29.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-31.jpg",
+          "large": "asset:prtf-night/prtf-night-31.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-36.jpg",
+          "large": "asset:prtf-night/prtf-night-36.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-39.jpg",
+          "large": "asset:prtf-night/prtf-night-39.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-2.jpg",
+          "large": "asset:prtf-night/prtf-night-2.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-8.jpg",
+          "large": "asset:prtf-night/prtf-night-8.jpg"
+        }
+      ],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Duizenden studenten in één hal, met één songboek. Massacantus in Flexpo Gent.",
+            "en": "Thousands of students in one hall, with one songbook. Massacantus at Flexpo Ghent."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "een-avond-in-vijf-fotos",
+      "type": "journal",
+      "date": "2025-06-20",
+      "readMin": 4,
+      "venue": null,
+      "artist": null,
+      "tags": [
+        "werkwijze"
+      ],
+      "title": {
+        "nl": "Een avond in vijf foto’s",
+        "en": "A night in five photos"
+      },
+      "excerpt": {
+        "nl": "Van een avond van zes uur blijven er na het selecteren vaak een paar honderd foto’s over. Maar als ik er maar vijf mocht houden, welke zouden het zijn? De zaal die nog leeg is, de eerste die danst, de drop, het moment ertussen, en de laatste die naar huis gaat.",
+        "en": "From a six-hour night, a few hundred photos usually survive the edit. But if I could only keep five, which would they be? The room while it's still empty, the first one dancing, the drop, the moment in between, and the last one heading home."
+      },
+      "photos": [],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Van een avond van zes uur blijven er na het selecteren vaak een paar honderd foto’s over. Dat is wat een organisator nodig heeft. Maar als ik er maar vijf mocht houden, welke zouden het zijn?",
+            "en": "From a six-hour night, a few hundred photos usually survive the edit. That's what an organiser needs. But if I could only keep five, which would they be?"
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "nl": "Eén: de lege zaal",
+            "en": "One: the empty room"
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Voor de deuren opengaan. Het licht staat al aan, de rook hangt al, maar er is nog niemand. Die foto vertelt wat er komt.",
+            "en": "Before the doors open. The lights are on, the haze is hanging, but nobody is there yet. That photo tells you what is coming."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "nl": "Twee: de eerste die danst",
+            "en": "Two: the first one dancing"
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Er is altijd iemand die begint. Alleen, of met één vriend, midden op een lege vloer. Zonder hen begint de avond niet.",
+            "en": "There's always someone who starts. Alone, or with one friend, in the middle of an empty floor. Without them the night doesn't start."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "nl": "Drie en vier: de drop, en wat ertussen zit",
+            "en": "Three and four: the drop, and what is in between"
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "De drop is de foto die iedereen wil: handen in de lucht, confetti, licht. Maar de foto die ik zelf het liefst heb, is vaak die van net ervoor of net erna. Iemand die even uitblaast. Twee vrienden die lachen om iets wat niemand anders hoorde.",
+            "en": "The drop is the photo everyone wants: hands up, confetti, light. But the one I like best myself is often just before or just after. Someone catching their breath. Two friends laughing at something nobody else heard."
+          }
+        },
+        {
+          "kind": "quote",
+          "text": {
+            "nl": "De beste foto van de avond is zelden de luidste.",
+            "en": "The best photo of the night is rarely the loudest."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "nl": "Vijf: de laatste",
+            "en": "Five: the last one"
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Het licht gaat aan, de muziek uit, en iemand trekt de jas aan. Die foto sluit het verhaal.",
+            "en": "The lights come on, the music stops, and someone puts on their coat. That photo closes the story."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jazz-int-park",
+      "type": "story",
+      "date": "2025-06-01",
+      "readMin": 3,
+      "venue": "voorhavenpark",
+      "artist": null,
+      "tags": [
+        "festival",
+        "concert"
+      ],
+      "title": {
+        "nl": "Jazz int park",
+        "en": "Jazz int park"
+      },
+      "excerpt": {
+        "nl": "Jazz in openlucht tussen de oude treinsporen van het Voorhavenpark: een zomeravond waar zachte klanken en de sfeer van de haven samenvielen.",
+        "en": "Open-air jazz among the old railway tracks of Voorhavenpark: a summer evening where soft sounds and the feel of the old docks came together."
+      },
+      "photos": [
+        {
+          "src": "asset:prtf-event/sized/prtf-event-6.jpg",
+          "large": "asset:prtf-event/prtf-event-6.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-14.jpg",
+          "large": "asset:prtf-event/prtf-event-14.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-24.jpg",
+          "large": "asset:prtf-event/prtf-event-24.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-30.jpg",
+          "large": "asset:prtf-event/prtf-event-30.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-36.jpg",
+          "large": "asset:prtf-event/prtf-event-36.jpg"
+        }
+      ],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Na een seizoen vol clubs en rook was dit een andere opdracht: daglicht, een park, en muziek die niet om aandacht schreeuwt. Jazz int park bracht een namiddag en avond lang zachte klanken naar het Voorhavenpark.",
+            "en": "After a season of clubs and haze this was a different job: daylight, a park, and music that doesn't shout for attention. Jazz int park brought an afternoon and evening of soft sounds to Voorhavenpark."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Het park zelf deed veel van het werk. De oude treinsporen, de kasseien en de treinwagons gaven elk beeld een achtergrond met karakter. Ik zocht vooral de momenten waarop muzikanten en publiek naar elkaar keken.",
+            "en": "The park did a lot of the work itself. The old railway tracks, the cobbles and the train carriages gave every shot a background with character. I mostly looked for the moments when musicians and audience looked at each other."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            1,
+            2
+          ]
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Toen de zon zakte, kleurde alles goud. Dat is het half uur waarvoor je zo’n dag fotografeert.",
+            "en": "When the sun went down, everything turned gold. That's the half hour you shoot a day like this for."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "skumic",
+      "type": "photo",
+      "date": "2025-03-28",
+      "readMin": null,
+      "venue": "place2party",
+      "artist": null,
+      "tags": [
+        "nightlife",
+        "dj"
+      ],
+      "title": {
+        "nl": "Skumic",
+        "en": "Skumic"
+      },
+      "excerpt": {
+        "nl": "Zware kicks, geen pauze.",
+        "en": "Heavy kicks, no breaks."
+      },
+      "photos": [
+        {
+          "src": "asset:prtf-night/sized/prtf-night-5.jpg",
+          "large": "asset:prtf-night/prtf-night-5.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-9.jpg",
+          "large": "asset:prtf-night/prtf-night-9.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-14.jpg",
+          "large": "asset:prtf-night/prtf-night-14.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-20.jpg",
+          "large": "asset:prtf-night/prtf-night-20.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-24.jpg",
+          "large": "asset:prtf-night/prtf-night-24.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-30.jpg",
+          "large": "asset:prtf-night/prtf-night-30.jpg"
+        }
+      ],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Een compromisloze set van Skumic in Place2Party: druk, tempo en een dansvloer die nooit stilviel.",
+            "en": "An uncompromising set by Skumic at Place2Party: pressure, pace and a dance floor that never went quiet."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "viktor-verhulst",
+      "type": "story",
+      "date": "2025-03-01",
+      "readMin": 3,
+      "venue": "place2party",
+      "artist": null,
+      "tags": [
+        "nightlife",
+        "dj"
+      ],
+      "title": {
+        "nl": "Viktor Verhulst",
+        "en": "Viktor Verhulst"
+      },
+      "excerpt": {
+        "nl": "Een set die toegankelijk bleef zonder aan clubkracht in te boeten. Vloeiende overgangen en een feilloos gevoel voor de zaal hielden de energie de hele nacht hoog.",
+        "en": "A set that stayed accessible without losing its club drive. Smooth transitions and a flawless read of the room kept the energy up all night."
+      },
+      "photos": [
+        {
+          "src": "asset:prtf-night/sized/prtf-night-1.jpg",
+          "large": "asset:prtf-night/prtf-night-1.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-10.jpg",
+          "large": "asset:prtf-night/prtf-night-10.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-16.jpg",
+          "large": "asset:prtf-night/prtf-night-16.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-28.jpg",
+          "large": "asset:prtf-night/prtf-night-28.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-34.jpg",
+          "large": "asset:prtf-night/prtf-night-34.jpg"
+        }
+      ],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Sommige DJ’s spelen voor zichzelf, anderen voor de zaal. Viktor Verhulst hoort duidelijk bij de tweede soort. Hij keek meer naar de dansvloer dan naar zijn decks, en dat zag je aan de vloer.",
+            "en": "Some DJs play for themselves, others for the room. Viktor Verhulst clearly belongs to the second kind. He watched the dance floor more than his decks, and the floor showed it."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            0,
+            1
+          ]
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Place2Party is een zaal die snel reageert: open, met krachtig geluid en licht dat meebeweegt. Ik werkte vooral vanaf het podium, met het publiek als achtergrond van de DJ, en vanaf de vloer met de DJ als achtergrond van het publiek.",
+            "en": "Place2Party is a room that answers fast: open, with strong sound and light that moves along. I mostly worked from the stage, with the crowd as the DJ’s background, and from the floor with the DJ as the crowd’s."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            2
+          ]
+        },
+        {
+          "kind": "quote",
+          "text": {
+            "nl": "Het mooiste compliment voor een DJ: niemand ging naar de bar.",
+            "en": "The best compliment for a DJ: nobody went to the bar."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "student-welcome",
+      "type": "photo",
+      "date": "2025-02-15",
+      "readMin": null,
+      "venue": "nelson-mandelaplein",
+      "artist": null,
+      "tags": [
+        "student",
+        "festival"
+      ],
+      "title": {
+        "nl": "Student Welcome",
+        "en": "Student Welcome"
+      },
+      "excerpt": {
+        "nl": "Het academiejaar, met een knal geopend.",
+        "en": "The academic year, opened with a bang."
+      },
+      "photos": [
+        {
+          "src": "asset:prtf-event/sized/prtf-event-8.jpg",
+          "large": "asset:prtf-event/prtf-event-8.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-17.jpg",
+          "large": "asset:prtf-event/prtf-event-17.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-28.jpg",
+          "large": "asset:prtf-event/prtf-event-28.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-35.jpg",
+          "large": "asset:prtf-event/prtf-event-35.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-3.jpg",
+          "large": "asset:prtf-event/prtf-event-3.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-13.jpg",
+          "large": "asset:prtf-event/prtf-event-13.jpg"
+        },
+        {
+          "src": "asset:prtf-event/sized/prtf-event-23.jpg",
+          "large": "asset:prtf-event/prtf-event-23.jpg"
+        }
+      ],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Student Welcome Kortrijk: het Nelson Mandelaplein vol studenten, voor de grote start van het jaar.",
+            "en": "Student Welcome Kortrijk: the Nelson Mandelaplein full of students, for the big start of the year."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lil-kleine",
+      "type": "story",
+      "date": "2025-02-02",
+      "readMin": 3,
+      "venue": "place2party",
+      "artist": null,
+      "tags": [
+        "nightlife",
+        "concert"
+      ],
+      "title": {
+        "nl": "Lil Kleine",
+        "en": "Lil Kleine"
+      },
+      "excerpt": {
+        "nl": "Een show vol hits en rauwe intensiteit. De zaal reageerde meteen, en elke tekst en elke beat werd tot achteraan gevoeld.",
+        "en": "A show full of hits and raw intensity. The crowd answered at once, and every lyric and beat was felt right to the back."
+      },
+      "photos": [
+        {
+          "src": "asset:prtf-night/sized/prtf-night-27.jpg",
+          "large": "asset:prtf-night/prtf-night-27.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-33.jpg",
+          "large": "asset:prtf-night/prtf-night-33.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-38.jpg",
+          "large": "asset:prtf-night/prtf-night-38.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-4.jpg",
+          "large": "asset:prtf-night/prtf-night-4.jpg"
+        },
+        {
+          "src": "asset:prtf-night/sized/prtf-night-11.jpg",
+          "large": "asset:prtf-night/prtf-night-11.jpg"
+        }
+      ],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Een optreden is anders dan een DJ-set. Er is een begin, een opbouw en een einde, en de artiest beweegt. Lil Kleine stond nooit stil, dus ik ook niet.",
+            "en": "A live show is different from a DJ set. There's a start, a build and an end, and the artist moves. Lil Kleine never stood still, so neither did I."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Vanaf de eerste track zong de zaal mee. Dat is het moment waarop ik me omdraai: de foto’s van het publiek zijn op zo’n avond minstens zo sterk als die van het podium.",
+            "en": "From the first track the room sang along. That's the moment I turn around: on a night like this, the photos of the crowd are at least as strong as those of the stage."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            1,
+            2
+          ]
+        },
+        {
+          "kind": "quote",
+          "text": {
+            "nl": "Elke tekst werd tot achteraan meegezongen.",
+            "en": "Every lyric was sung right to the back."
+          }
+        },
+        {
+          "kind": "photos",
+          "of": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "wat-ik-meeneem-naar-een-shoot",
+      "type": "journal",
+      "date": "2025-01-10",
+      "readMin": 6,
+      "venue": null,
+      "artist": null,
+      "tags": [
+        "gear"
+      ],
+      "title": {
+        "nl": "Wat er in mijn tas zit",
+        "en": "What's in my bag"
+      },
+      "excerpt": {
+        "nl": "Twee bodies, drie lenzen, meer batterijen dan nodig en een zaklamp die vaker gebruikt wordt dan je zou denken. Een eerlijke kijk op wat ik meeneem naar een nacht in de club, en wat na een jaar thuis is gebleven.",
+        "en": "Two bodies, three lenses, more batteries than needed and a torch that gets used more than you'd think. An honest look at what I bring to a night at the club, and what stayed at home after a year."
+      },
+      "photos": [],
+      "body": [
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Mensen vragen vaak wat ik meeneem naar een shoot. Het eerlijke antwoord: minder dan vroeger. Na een jaar clubs en events weet ik wat ik echt gebruik, en wat alleen maar zwaar is.",
+            "en": "People often ask what I bring to a shoot. The honest answer: less than I used to. After a year of clubs and events I know what I really use, and what is just heavy."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "nl": "Twee bodies",
+            "en": "Two bodies"
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Eén met een groothoek, één met een lichtsterke standaardlens. Wisselen van lens in een volle, donkere zaal kost je altijd net dat ene moment.",
+            "en": "One with a wide angle, one with a fast standard lens. Changing lenses in a packed, dark room always costs you that one moment."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "nl": "De kleine dingen",
+            "en": "The small things"
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Meer batterijen en kaarten dan nodig, oordopjes, een kleine zaklamp om in het donker iets terug te vinden, en een doek voor de lens als de rookmachine weer eens overuren draait.",
+            "en": "More batteries and cards than needed, earplugs, a small torch to find things in the dark, and a cloth for the lens when the haze machine works overtime again."
+          }
+        },
+        {
+          "kind": "quote",
+          "text": {
+            "nl": "Het beste stuk gear is nog altijd een goed paar schoenen.",
+            "en": "The best piece of gear is still a good pair of shoes."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "nl": "Wat thuisblijft",
+            "en": "What stays at home"
+          }
+        },
+        {
+          "kind": "text",
+          "text": {
+            "nl": "Het statief, de telelens en de tweede flitser. Allemaal nuttig, maar niet in een club waar je de hele avond tussen de mensen staat.",
+            "en": "The tripod, the telephoto and the second flash. All useful, but not in a club where you're among the people all night."
+          }
+        }
+      ]
+    }
+  ]
+}

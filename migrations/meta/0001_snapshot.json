@@ -1,0 +1,451 @@
+{
+  "version": "5",
+  "dialect": "mysql",
+  "id": "b35baf39-30ff-417e-8bda-bd83a0781d51",
+  "prevId": "9196924e-fa31-435a-b689-63479f8ad3d2",
+  "tables": {
+    "artist": {
+      "name": "artist",
+      "columns": {
+        "ID": {
+          "name": "ID",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "SLUG": {
+          "name": "SLUG",
+          "type": "varchar(120)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "NAME": {
+          "name": "NAME",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "ROLE": {
+          "name": "ROLE",
+          "type": "varchar(120)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "GENRES": {
+          "name": "GENRES",
+          "type": "json",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "ABOUT": {
+          "name": "ABOUT",
+          "type": "json",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {
+        "artist_ID": {
+          "name": "artist_ID",
+          "columns": [
+            "ID"
+          ]
+        }
+      },
+      "uniqueConstraints": {
+        "idx_artist_slug_unique": {
+          "name": "idx_artist_slug_unique",
+          "columns": [
+            "SLUG"
+          ]
+        }
+      },
+      "checkConstraint": {}
+    },
+    "photo": {
+      "name": "photo",
+      "columns": {
+        "ID": {
+          "name": "ID",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "SRC": {
+          "name": "SRC",
+          "type": "varchar(500)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "LARGE": {
+          "name": "LARGE",
+          "type": "varchar(500)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "WIDTH": {
+          "name": "WIDTH",
+          "type": "int",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "HEIGHT": {
+          "name": "HEIGHT",
+          "type": "int",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "ALT": {
+          "name": "ALT",
+          "type": "json",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {
+        "photo_ID": {
+          "name": "photo_ID",
+          "columns": [
+            "ID"
+          ]
+        }
+      },
+      "uniqueConstraints": {
+        "idx_photo_src_unique": {
+          "name": "idx_photo_src_unique",
+          "columns": [
+            "SRC"
+          ]
+        }
+      },
+      "checkConstraint": {}
+    },
+    "post": {
+      "name": "post",
+      "columns": {
+        "ID": {
+          "name": "ID",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "SLUG": {
+          "name": "SLUG",
+          "type": "varchar(160)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "TYPE": {
+          "name": "TYPE",
+          "type": "varchar(20)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "STATUS": {
+          "name": "STATUS",
+          "type": "varchar(20)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "default": "'draft'"
+        },
+        "DATE": {
+          "name": "DATE",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "READ_MIN": {
+          "name": "READ_MIN",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "VENUE_ID": {
+          "name": "VENUE_ID",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "ARTIST_ID": {
+          "name": "ARTIST_ID",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "TAGS": {
+          "name": "TAGS",
+          "type": "json",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "TITLE": {
+          "name": "TITLE",
+          "type": "json",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "EXCERPT": {
+          "name": "EXCERPT",
+          "type": "json",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "BODY": {
+          "name": "BODY",
+          "type": "json",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "CREATED_AT": {
+          "name": "CREATED_AT",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "default": "(now())"
+        },
+        "UPDATED_AT": {
+          "name": "UPDATED_AT",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "onUpdate": true,
+          "default": "(now())"
+        }
+      },
+      "indexes": {
+        "idx_post_status_date": {
+          "name": "idx_post_status_date",
+          "columns": [
+            "STATUS",
+            "DATE"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "post_VENUE_ID_venue_ID_fk": {
+          "name": "post_VENUE_ID_venue_ID_fk",
+          "tableFrom": "post",
+          "tableTo": "venue",
+          "columnsFrom": [
+            "VENUE_ID"
+          ],
+          "columnsTo": [
+            "ID"
+          ],
+          "onDelete": "set null",
+          "onUpdate": "no action"
+        },
+        "post_ARTIST_ID_artist_ID_fk": {
+          "name": "post_ARTIST_ID_artist_ID_fk",
+          "tableFrom": "post",
+          "tableTo": "artist",
+          "columnsFrom": [
+            "ARTIST_ID"
+          ],
+          "columnsTo": [
+            "ID"
+          ],
+          "onDelete": "set null",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "post_ID": {
+          "name": "post_ID",
+          "columns": [
+            "ID"
+          ]
+        }
+      },
+      "uniqueConstraints": {
+        "idx_post_slug_unique": {
+          "name": "idx_post_slug_unique",
+          "columns": [
+            "SLUG"
+          ]
+        }
+      },
+      "checkConstraint": {}
+    },
+    "post_photo": {
+      "name": "post_photo",
+      "columns": {
+        "POST_ID": {
+          "name": "POST_ID",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "POSITION": {
+          "name": "POSITION",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "PHOTO_ID": {
+          "name": "PHOTO_ID",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "post_photo_POST_ID_post_ID_fk": {
+          "name": "post_photo_POST_ID_post_ID_fk",
+          "tableFrom": "post_photo",
+          "tableTo": "post",
+          "columnsFrom": [
+            "POST_ID"
+          ],
+          "columnsTo": [
+            "ID"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "post_photo_PHOTO_ID_photo_ID_fk": {
+          "name": "post_photo_PHOTO_ID_photo_ID_fk",
+          "tableFrom": "post_photo",
+          "tableTo": "photo",
+          "columnsFrom": [
+            "PHOTO_ID"
+          ],
+          "columnsTo": [
+            "ID"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "post_photo_POST_ID_POSITION_pk": {
+          "name": "post_photo_POST_ID_POSITION_pk",
+          "columns": [
+            "POST_ID",
+            "POSITION"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraint": {}
+    },
+    "venue": {
+      "name": "venue",
+      "columns": {
+        "ID": {
+          "name": "ID",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "SLUG": {
+          "name": "SLUG",
+          "type": "varchar(120)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "NAME": {
+          "name": "NAME",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "CITY": {
+          "name": "CITY",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "TYPE": {
+          "name": "TYPE",
+          "type": "json",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "URL": {
+          "name": "URL",
+          "type": "varchar(500)",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "ABOUT": {
+          "name": "ABOUT",
+          "type": "json",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {
+        "venue_ID": {
+          "name": "venue_ID",
+          "columns": [
+            "ID"
+          ]
+        }
+      },
+      "uniqueConstraints": {
+        "idx_venue_slug_unique": {
+          "name": "idx_venue_slug_unique",
+          "columns": [
+            "SLUG"
+          ]
+        }
+      },
+      "checkConstraint": {}
+    }
+  },
+  "views": {},
+  "_meta": {
+    "schemas": {},
+    "tables": {},
+    "columns": {}
+  },
+  "internal": {
+    "tables": {},
+    "indexes": {}
+  }
+}
