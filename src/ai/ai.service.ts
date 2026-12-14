@@ -12,11 +12,11 @@ import { createGroq } from '@ai-sdk/groq';
 import { APICallError, type LanguageModel, type ModelMessage, type UserContent, generateText, Output } from 'ai';
 import { readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
-import { eq, inArray } from 'drizzle-orm';
+import { and, desc, eq, inArray } from 'drizzle-orm';
 import sharp from 'sharp';
 import { z } from 'zod';
 import { type DatabaseProvider, InjectDrizzle } from '../drizzle/drizzle.provider';
-import { aiStyle, artist, photo, venue, type PostType } from '../drizzle/schema';
+import { aiStyle, artist, photo, post, venue, type PostType } from '../drizzle/schema';
 import type { AiConfig, ServerConfig } from '../config/configuration';
 import { StorageService } from '../storage/storage.service';
 import { checkBody } from '../blog/body.validate';
@@ -32,6 +32,9 @@ const MAX_IMAGES = 12;
 const DRAFT_TIMEOUT_MS = 120_000;
 const TRANSLATE_TIMEOUT_MS = 60_000;
 const MAX_OUTPUT_TOKENS = 16_000;
+// Earlier posts of the same type shown as examples, and how much of each text
+const EXAMPLE_POSTS = 3;
+const EXAMPLE_TEXT_CHARS = 600;
 
 interface Model {
   name: string;
@@ -165,10 +168,16 @@ export class AiService {
     const links = await readLinks(findLinks(context));
     const photos = photoIds.length ? await this.db.select().from(photo).where(inArray(photo.id, photoIds)) : [];
     const ordered = photoIds.map((id) => photos.find((p) => p.id === id)).filter((p) => p != null);
-    const [venues, artists, styles] = await Promise.all([
+    const [venues, artists, styles, examples] = await Promise.all([
       this.db.select({ id: venue.id, name: venue.name, city: venue.city }).from(venue),
       this.db.select({ id: artist.id, name: artist.name, role: artist.role }).from(artist),
       this.getStyles(),
+      this.db
+        .select({ title: post.title, excerpt: post.excerpt, tags: post.tags, body: post.body })
+        .from(post)
+        .where(and(eq(post.type, type), eq(post.status, 'published')))
+        .orderBy(desc(post.date), desc(post.id))
+        .limit(EXAMPLE_POSTS),
     ]);
 
     const shapeOf = (p: (typeof ordered)[number]) => (p.width && p.height ? (p.height > p.width ? 'tall (portrait)' : 'wide (landscape)') : 'unknown shape');
@@ -180,6 +189,11 @@ export class AiService {
         : 'The post has no photos yet: use no photo pieces or photo blocks.',
       `Known venues (id: name, city):\n${venues.map((v) => `${v.id}: ${v.name}, ${v.city}`).join('\n') || '(none)'}`,
       `Known artists (id: name, role):\n${artists.map((a) => `${a.id}: ${a.name}, ${a.role}`).join('\n') || '(none)'}`,
+      ...(examples.length
+        ? [
+            `The owner's latest published posts of this type, as examples of how such a post is built and written (long texts cut short with "…"). Follow their tone, length and kind of structure; never copy their facts, names or sentences into this post:\n${examples.map((e, i) => `Example ${i + 1}:\n${JSON.stringify(exampleOf(e))}`).join('\n\n')}`,
+          ]
+        : []),
       'Draft the post.',
     ].join('\n\n');
 
@@ -395,6 +409,15 @@ ${JSON.stringify(z.toJSONSchema(schema))}`,
 // Plain hyphens and spaces (models sometimes use non-breaking ones)
 const plain = (text: string | null | undefined) =>
   (text ?? '').replace(/[‐‑]/g, '-').replace(/[  ]/g, ' ').trim();
+
+// An earlier post as an example for the model: its texts cut short
+function exampleOf(p: { title: Localized; excerpt: Localized; tags: string[]; body: Body }) {
+  const cut = (l: Localized) =>
+    Object.fromEntries(LANGS.map((lang) => [lang, (l[lang] ?? '').length > EXAMPLE_TEXT_CHARS ? `${l[lang].slice(0, EXAMPLE_TEXT_CHARS)}…` : l[lang]]));
+  const piece = (item: Piece) => (item.kind === 'text' ? { ...item, text: cut(item.text) } : item);
+  const body = p.body.map((b) => ('text' in b ? { ...b, text: cut(b.text) } : b.kind === 'row' ? { ...b, items: b.items.map(piece) } : b));
+  return { title: p.title, excerpt: p.excerpt, tags: p.tags, body };
+}
 
 // Small slips a model makes in a draft: a single piece instead of a list,
 // a field left out instead of null
